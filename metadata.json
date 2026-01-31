@@ -1,0 +1,7 @@
+{
+  "name": "AlejandraInDesign",
+  "description": "A luxury boutique jewelry website featuring an AI-powered curator for inventory management and customer engagement.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
